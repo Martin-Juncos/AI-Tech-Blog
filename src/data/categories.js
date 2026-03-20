@@ -1,0 +1,58 @@
+export const categories = [
+  {
+    id: 'cat-ia',
+    slug: 'inteligencia-artificial',
+    name: 'Inteligencia Artificial',
+    description: 'Modelos, agentes, adopcion y criterios practicos para usar IA con impacto real.',
+    icon: 'inteligencia-artificial',
+  },
+  {
+    id: 'cat-ml',
+    slug: 'machine-learning',
+    name: 'Machine Learning',
+    description: 'Sistemas predictivos, evaluacion de modelos y decisiones de producto basadas en datos.',
+    icon: 'machine-learning',
+  },
+  {
+    id: 'cat-tools',
+    slug: 'herramientas-ia',
+    name: 'Herramientas IA',
+    description: 'Plataformas, apps y stacks para trabajar mejor con automatizacion, copilotos y flujos asistidos.',
+    icon: 'herramientas-ia',
+  },
+  {
+    id: 'cat-web',
+    slug: 'desarrollo-web',
+    name: 'Desarrollo Web',
+    description: 'Frontend, experiencia de producto, arquitectura y patrones modernos para construir mejor.',
+    icon: 'desarrollo-web',
+  },
+  {
+    id: 'cat-automation',
+    slug: 'automatizacion',
+    name: 'Automatizacion',
+    description: 'Procesos, agentes y operaciones repetibles para equipos que quieren escalar con menos friccion.',
+    icon: 'automatizacion',
+  },
+  {
+    id: 'cat-news',
+    slug: 'noticias-tech',
+    name: 'Noticias Tech',
+    description: 'Cambios de industria, lanzamientos y movimientos que reordenan el panorama tecnologico.',
+    icon: 'noticias-tech',
+  },
+  {
+    id: 'cat-guides',
+    slug: 'tutoriales',
+    name: 'Tutoriales',
+    description: 'Guias aplicadas para pasar de la teoria a implementaciones concretas y mantenibles.',
+    icon: 'tutoriales',
+  },
+  {
+    id: 'cat-opinion',
+    slug: 'opinion',
+    name: 'Opinion',
+    description: 'Contexto, criterio editorial y lecturas sobre el impacto cultural y de producto de la IA.',
+    icon: 'opinion',
+  },
+]

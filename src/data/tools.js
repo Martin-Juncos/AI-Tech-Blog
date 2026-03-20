@@ -1,0 +1,42 @@
+export const tools = [
+  {
+    id: 'tool-1',
+    slug: 'workspace-de-agentes',
+    name: 'Workspaces de Agentes',
+    description: 'Entornos donde un equipo combina prompts, contexto persistente y ejecucion automatizada.',
+    category: 'Herramientas IA',
+    linkOrLabel: 'Explorar concepto',
+  },
+  {
+    id: 'tool-2',
+    slug: 'observabilidad-de-prompts',
+    name: 'Observabilidad de Prompts',
+    description: 'Seguimiento de calidad, costo y estabilidad para flujos que dependen de LLMs.',
+    category: 'Automatizacion',
+    linkOrLabel: 'Ver buenas practicas',
+  },
+  {
+    id: 'tool-3',
+    slug: 'stack-rag-minimo',
+    name: 'Stack RAG Minimo',
+    description: 'Una base liviana para conectar contenido propio con asistentes y respuestas contextualizadas.',
+    category: 'Inteligencia Artificial',
+    linkOrLabel: 'Ir a la guia',
+  },
+  {
+    id: 'tool-4',
+    slug: 'ui-editorial-para-productos-tech',
+    name: 'UI Editorial Tech',
+    description: 'Patrones de interfaz para mezclar lectura, descubrimiento y bloques interactivos sin ruido.',
+    category: 'Desarrollo Web',
+    linkOrLabel: 'Abrir framework',
+  },
+  {
+    id: 'tool-5',
+    slug: 'sistema-de-contenido-mock',
+    name: 'Sistema de Contenido Mock',
+    description: 'Estrategia para lanzar MVPs editoriales con datos locales bien organizados y faciles de escalar.',
+    category: 'Tutoriales',
+    linkOrLabel: 'Leer enfoque',
+  },
+]
